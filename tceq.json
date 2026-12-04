@@ -3,9 +3,9 @@
  "source": "TCEQ Air Emission Event Reports",
  "cn": "CN601720345",
  "lookback_days": 60,
- "fetched_at": "2026-12-04T09:56:42.327Z",
+ "fetched_at": "2026-12-04T19:10:05.244Z",
  "ok": false,
- "err": "HTTP 522",
+ "err": "network: The operation was aborted due to timeout",
  "last_ok_at": "2026-12-01T21:15:29.364Z",
  "incidents": [
   {
