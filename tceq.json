@@ -3,11 +3,21 @@
  "source": "TCEQ Air Emission Event Reports",
  "cn": "CN601720345",
  "lookback_days": 60,
- "fetched_at": "2026-12-23T02:27:43.814Z",
- "ok": false,
- "err": "network: The operation was aborted due to timeout",
- "last_ok_at": "2026-12-01T21:15:29.364Z",
+ "fetched_at": "2026-12-23T10:13:05.379Z",
+ "ok": true,
+ "err": "",
+ "last_ok_at": "2026-12-23T10:13:05.379Z",
  "incidents": [
+  {
+   "id": "469874",
+   "rn": "RN103196689",
+   "name": "FREEPORT LNG LIQUEFACTION PLANT",
+   "began": "12/15/2026 03:20 AM",
+   "ended": "12/15/2026 01:50 PM",
+   "eventType": "EMISSIONS EVENT",
+   "reportType": "INITIAL",
+   "reportDate": "12/16/2026"
+  },
   {
    "id": "467817",
    "rn": "RN103196689",
@@ -57,51 +67,9 @@
    "eventType": "EMISSIONS EVENT",
    "reportType": "FINAL",
    "reportDate": "10/27/2026"
-  },
-  {
-   "id": "467180",
-   "rn": "RN103196689",
-   "name": "FREEPORT LNG LIQUEFACTION PLANT",
-   "began": "10/20/2026 05:35 AM",
-   "ended": "10/21/2026 05:50 AM",
-   "eventType": "EMISSIONS EVENT",
-   "reportType": "FINAL",
-   "reportDate": "10/20/2026"
-  },
-  {
-   "id": "466322",
-   "rn": "RN103196689",
-   "name": "FREEPORT LNG LIQUEFACTION PLANT",
-   "began": "10/02/2026 05:40 AM",
-   "ended": "10/09/2026 03:00 AM",
-   "eventType": "EMISSIONS EVENT",
-   "reportType": "FINAL",
-   "reportDate": "10/19/2026"
   }
  ],
  "details": {
-  "466322": {
-   "status": "OPEN",
-   "reportType": "FINAL",
-   "unit": "Freeport LNG Liquefaction Plant",
-   "facility": "Liquefaction Train 2 / TRAIN 2",
-   "duration": "165 hours, 20 minutes",
-   "cause": "During operation of Freeport LNG's Liquefaction Plant, Train 2 was brought down for maintenance work on the 12K-32 compressor system. This maintenance activity resulted in venting to the Liquefaction flare (EPN: LIQFLARE).",
-   "notified": "10/02/2026 11:45 PM",
-   "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:39.542Z"
-  },
-  "467180": {
-   "status": "CLOSED",
-   "reportType": "FINAL",
-   "unit": "Liquefaction Train 3",
-   "facility": "Liquefaction Train 3 / TRAIN 3",
-   "duration": "24 hours, 15 minutes",
-   "cause": "During operation of Freeport LNG's Liquefaction Plant, the facility experienced a trip of the Liquefaction Train 3. Train 3 tripped due to an issue with the 13K-31 compressor system. This occurrence resulted in unavoidable venting to the Liquefaction Flare (EPN: LIQFLARE).",
-   "notified": "10/20/2026 01:48 PM",
-   "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:37.863Z"
-  },
   "467641": {
    "status": "CLOSED",
    "reportType": "FINAL",
@@ -111,7 +79,7 @@
    "cause": "During operation of Freeport LNG's Pretreatment Facility, Trains 1, 2, and 3 tripped due to an incoming power feed interruption. The trips resulted in unplanned and unavoidable venting to the Pretreatment Flare (EPN: PTFFLARE).",
    "notified": "10/27/2026 12:00 AM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:36.268Z"
+   "fetchedAt": "2026-12-23T10:13:14.072Z"
   },
   "467647": {
    "status": "OPEN",
@@ -122,7 +90,7 @@
    "cause": "During operation of Freeport LNG's Pretreatment Facility, Trains 1, 2, and 3 underwent a restart after a trip caused by an incoming power feed interruption. The restart resulted in unavoidable venting to the Pretreatment Flare (EPN: PTFFLARE)",
    "notified": "10/27/2026 03:08 PM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:34.733Z"
+   "fetchedAt": "2026-12-23T10:13:12.683Z"
   },
   "467685": {
    "status": "CLOSED",
@@ -133,10 +101,10 @@
    "cause": "During operation of Freeport LNG's Liquefaction Plant, Trains 1, 2, and 3 tripped due to an incoming power feed interruption. The trips resulted in unplanned and unavoidable venting to the Liquefaction Flare (EPN: LIQFLARE).",
    "notified": "10/26/2026 05:16 PM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:33.233Z"
+   "fetchedAt": "2026-12-23T10:13:11.282Z"
   },
   "467708": {
-   "status": "OPEN",
+   "status": "CLOSED",
    "reportType": "FINAL",
    "unit": "FREEPORT LNG LIQUEFACTION PLANT - TRAINS 1, 2, & 3",
    "facility": "LIQUEFACTION TRAINS 1, 2, & 3 / TRAINS 123",
@@ -144,10 +112,10 @@
    "cause": "During operation of Freeport LNG's Liquefaction Plant, Trains 1, 2, and 3 underwent a restart after a trip caused by an incoming power feed interruption. The restarts resulted in unplanned and unavoidable venting to the Liquefaction Flare (EPN: LIQFLARE).",
    "notified": "10/28/2026 01:30 PM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T21:15:31.655Z"
+   "fetchedAt": "2026-12-23T10:13:09.854Z"
   },
   "467817": {
-   "status": "OPEN",
+   "status": "CLOSED",
    "reportType": "FINAL",
    "unit": "FREEPORT LNG LIQUEFACTION PLANT",
    "facility": "LIQUEFACTION TRAIN 2 / TRAIN 2",
@@ -155,7 +123,19 @@
    "cause": "During operation of Freeport LNG's Liquefaction Plant, Train 2 was brought down for maintenance work on the 12K-30 compressor system. The maintenance work resulted in venting to the Liquefaction flare (EPN: LIQFLARE).",
    "notified": "11/02/2026 12:37 AM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-01T02:18:16.867Z"
+   "fetchedAt": "2026-12-23T10:13:08.454Z"
+  },
+  "469874": {
+   "status": "OPEN",
+   "reportType": "INITIAL",
+   "unit": "Freeport LNG Liquefaction Plant",
+   "facility": "Liquefaction Train 2 / TRAIN 2",
+   "duration": "10 hours, 30 minutes",
+   "cause": "During operation of Freeport LNG's Liquefaction Plant, the facility experienced a trip of the Liquefaction Train 2. Train 2 tripped due to an issue with the 12K-32 compressor system. The trip resulted in unavoidable venting to the Liquefaction flare (EPN: LIQFLARE).",
+   "notified": "12/15/2026 02:52 PM",
+   "listReportType": "INITIAL",
+   "fetchedAt": "2026-12-23T10:13:07.054Z"
   }
- }
+ },
+ "paged": false
 }
