@@ -3,10 +3,10 @@
  "source": "TCEQ Air Emission Event Reports",
  "cn": "CN601720345",
  "lookback_days": 60,
- "fetched_at": "2026-12-30T00:44:58.459Z",
- "ok": false,
- "err": "network: The operation was aborted due to timeout",
- "last_ok_at": "2026-12-29T18:53:59.201Z",
+ "fetched_at": "2026-12-30T07:58:02.957Z",
+ "ok": true,
+ "err": "",
+ "last_ok_at": "2026-12-30T07:58:02.957Z",
  "incidents": [
   {
    "id": "469874",
@@ -39,7 +39,7 @@
    "cause": "During operation of Freeport LNG's Liquefaction Plant, Train 2 was brought down for maintenance work on the 12K-30 compressor system. The maintenance work resulted in venting to the Liquefaction flare (EPN: LIQFLARE).",
    "notified": "11/02/2026 12:37 AM",
    "listReportType": "FINAL",
-   "fetchedAt": "2026-12-29T02:59:48.811Z"
+   "fetchedAt": "2026-12-30T07:58:07.626Z"
   },
   "469874": {
    "status": "OPEN",
@@ -50,7 +50,8 @@
    "cause": "During operation of Freeport LNG's Liquefaction Plant, the facility experienced a trip of the Liquefaction Train 2. Train 2 tripped due to an issue with the 12K-32 compressor system. The trip resulted in unavoidable venting to the Liquefaction flare (EPN: LIQFLARE).",
    "notified": "12/15/2026 02:52 PM",
    "listReportType": "INITIAL",
-   "fetchedAt": "2026-12-29T02:59:47.324Z"
+   "fetchedAt": "2026-12-30T07:58:06.129Z"
   }
- }
+ },
+ "paged": false
 }
