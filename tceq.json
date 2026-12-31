@@ -3,20 +3,20 @@
  "source": "TCEQ Air Emission Event Reports",
  "cn": "CN601720345",
  "lookback_days": 60,
- "fetched_at": "2026-12-30T22:10:12.476Z",
+ "fetched_at": "2026-12-31T02:47:36.948Z",
  "ok": true,
  "err": "",
- "last_ok_at": "2026-12-30T22:10:12.476Z",
+ "last_ok_at": "2026-12-31T02:47:36.948Z",
  "incidents": [
   {
    "id": "469874",
    "rn": "RN103196689",
    "name": "FREEPORT LNG LIQUEFACTION PLANT",
    "began": "12/15/2026 03:20 AM",
-   "ended": "12/15/2026 01:50 PM",
+   "ended": "12/16/2026 02:50 AM",
    "eventType": "EMISSIONS EVENT",
-   "reportType": "INITIAL",
-   "reportDate": "12/16/2026"
+   "reportType": "FINAL",
+   "reportDate": "12/30/2026"
   },
   {
    "id": "467817",
@@ -43,14 +43,14 @@
   },
   "469874": {
    "status": "OPEN",
-   "reportType": "INITIAL",
+   "reportType": "FINAL",
    "unit": "Freeport LNG Liquefaction Plant",
    "facility": "Liquefaction Train 2 / TRAIN 2",
-   "duration": "10 hours, 30 minutes",
+   "duration": "23 hours, 30 minutes",
    "cause": "During operation of Freeport LNG's Liquefaction Plant, the facility experienced a trip of the Liquefaction Train 2. Train 2 tripped due to an issue with the 12K-32 compressor system. The trip resulted in unavoidable venting to the Liquefaction flare (EPN: LIQFLARE).",
    "notified": "12/15/2026 02:52 PM",
-   "listReportType": "INITIAL",
-   "fetchedAt": "2026-12-30T07:58:06.129Z"
+   "listReportType": "FINAL",
+   "fetchedAt": "2026-12-31T02:47:38.162Z"
   }
  },
  "paged": false
