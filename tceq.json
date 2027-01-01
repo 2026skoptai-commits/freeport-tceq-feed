@@ -3,9 +3,9 @@
  "source": "TCEQ Air Emission Event Reports",
  "cn": "CN601720345",
  "lookback_days": 60,
- "fetched_at": "2027-01-01T00:43:46.967Z",
- "ok": true,
- "err": "",
+ "fetched_at": "2027-01-01T08:27:45.119Z",
+ "ok": false,
+ "err": "HTTP 503",
  "last_ok_at": "2027-01-01T00:43:46.967Z",
  "incidents": [
   {
@@ -52,6 +52,5 @@
    "listReportType": "FINAL",
    "fetchedAt": "2026-12-31T02:47:38.162Z"
   }
- },
- "paged": false
+ }
 }
